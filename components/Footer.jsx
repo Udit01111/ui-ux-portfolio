@@ -272,7 +272,7 @@ const Footer = () => {
                     </div>
                     <p className="text-sm text-gray-400">
                       © {new Date().getFullYear()} Built with ❤️ and ✨ by
-                      Shashwat.
+                      Udit.
                     </p>
                   </div>
                 </div>
@@ -284,7 +284,7 @@ const Footer = () => {
               className="font-head relative text-center text-[12vw] leading-none font-extrabold tracking-tight text-white opacity-20"
               style={{ zIndex: 3 }}
             >
-              Shashwat
+              Udit.
             </div>
           </footer>
         </div>

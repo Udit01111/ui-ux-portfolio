@@ -17,33 +17,33 @@ const syne = Syne({
 });
 
 export const metadata = {
-  title: "Shashwat Portfolio",
+  title: "Udit Portfolio",
   description:
     "I craft intelligent, interactive user interfaces using modern web technologies like React, Next.js, and Tailwind.",
   keywords:
-    "Frontend Developer, React, Next.js, Web Development, Redux, JavaScript, TypeScript, Portfolio, Tailwind, GSAP, Framer, Shashwat",
+    "UI/UX Designer, Front-End Developer, React, Next.js, Web Development, Redux, JavaScript, TypeScript, Portfolio, Tailwind, GSAP, Framer, Udit",
   metadataBase: new URL("https://swayam-nine.vercel.app/"),
   openGraph: {
-    title: "Shashwat Portfolio",
+    title: "Udit Portfolio",
     description:
       "Interactive and performant web experiences with cutting-edge frontend tech.",
     url: "https://swayam-nine.vercel.app/",
-    siteName: "Shashwat's Portfolio",
+    siteName: "Udit Portfolio",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Shashwat's Portfolio",
+        alt: "Udit Portfolio",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shashwat",
+    title: "Udit",
     description: "Interactive and performant web experiences.",
-    creator: "@Shashwats",
+    creator: "@Udits",
     images: ["/og-image.png"],
   },
   icons: {
@@ -67,7 +67,7 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              name: "Shashwat",
+              name: "Udit",
               url: "https://swayam-nine.vercel.app",
               jobTitle: "Frontend Developer",
               sameAs: [

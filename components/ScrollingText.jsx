@@ -7,7 +7,7 @@ import {
   useAnimationFrame,
 } from "framer-motion";
 
-const ScrollingText = ({ text = "Think. Build. Ship. Repeat." }) => {
+const ScrollingText = ({ text = "Think. Design. Test. Repeat." }) => {
   const containerRef = useRef(null);
   const xPercent = useMotionValue(0);
   const direction = useRef(-1);

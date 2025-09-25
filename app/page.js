@@ -14,11 +14,12 @@ export default function Home() {
       <ScrollingText />
       <Projects />
       <Skills />
+      {/* <Skills />
       <ScrollingText />
       <Highlights />
       <About />
       <ScrollingText />
-      <Footer />
+      <Footer /> */}
     </>
   );
 }

@@ -14,18 +14,18 @@ const Navbar = () => {
           href="/"
           className="text-2xl font-extrabold font-head tracking-wide hover:text-gray-300 transition-colors"
         >
-          Shashwat
+          Laconic.
         </Link>
 
         {/* Desktop Menu */}
         <div className="hidden sm:flex items-center gap-4">
           <a
-            href="/Me"
+            href="https://www.behance.net/gallery/235302819/My-Designer-Portfolio"
             className="relative inline-block px-4 py-2 rounded-md text-sm font-medium text-white bg-black
-                       after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px]
-                       after:bg-white after:transition-all after:duration-300 hover:after:w-full"
+                      after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px]
+                      after:bg-white after:transition-all after:duration-300 hover:after:w-full"
           >
-            About
+            Explore
           </a>
         </div>
 
@@ -44,10 +44,10 @@ const Navbar = () => {
       {isMenuOpen && (
         <div className="sm:hidden bg-black border-t border-gray-800">
           <a
-            href="/Me"
+            href="https://www.behance.net/gallery/235302819/My-Designer-Portfolio"
             className="block px-4 py-2 text-sm font-medium text-white hover:bg-gray-800 transition-colors"
           >
-            About
+            Explore
           </a>
         </div>
       )}

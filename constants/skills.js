@@ -35,15 +35,15 @@ export const SKILLS = [
   { name: "JavaScript", logo: logo3 },
   { name: "TypeScript", logo: logo4 },
   { name: "React", logo: logo5 },
-  { name: "Next.js", logo: logo6 },
+  // { name: "Next.js", logo: logo6 },
   { name: "Tailwind CSS", logo: logo7 },
-  { name: "SASS", logo: logo8 },
-  { name: "Bootstrap", logo: logo9 },
-  { name: "Node.js", logo: logo11 },
-  { name: "Express.js", logo: logo12 },
-  { name: "Python", logo: logo13 },
-  { name: "MongoDB", logo: logo14 },
-  { name: "PostgreSQL", logo: logo16 },
+  // { name: "SASS", logo: logo8 },
+  // { name: "Bootstrap", logo: logo9 },
+  // { name: "Node.js", logo: logo11 },
+  // { name: "Express.js", logo: logo12 },
+  // { name: "Python", logo: logo13 },
+  // { name: "MongoDB", logo: logo14 },
+  // { name: "PostgreSQL", logo: logo16 },
   { name: "MySQL", logo: logo15 },
   { name: "Git", logo: logo19 },
   { name: "GitHub", logo: logo20 },
@@ -56,14 +56,14 @@ export const SKILLS = [
   { name: "Canva", logo: logo30 },
   { name: "Ant Design", logo: logo33 },
   { name: "Material UI", logo: logo34 },
-  { name: "PNPM", logo: logo35 },
+  // { name: "PNPM", logo: logo35 },
   { name: "GSAP", logo: logo36 },
   { name: "Supabase", logo: logo37 },
-  { name: "Shadcn", logo: logo38 },
+  // { name: "Shadcn", logo: logo38 },
 ];
 
 export const logos1 = [
-  { src: logo6, name: "Next.js" },
+  // { src: logo6, name: "Next.js" },
   { src: logo5, name: "React" },
   { src: logo7, name: "Tailwind" },
   { src: logo3, name: "JavaScript" },
@@ -72,16 +72,16 @@ export const logos1 = [
 ];
 
 export const logos2 = [
-  { src: logo11, name: "Node.js" },
+  // { src: logo11, name: "Node.js" },
   { src: logo25, name: "NPM" },
-  { src: logo16, name: "PostgreSQL" },
+  //{ src: logo16, name: "PostgreSQL" },
   { src: logo21, name: "Vercel" },
   { src: logo37, name: "Supabase" },
 ];
 
 export const logos3 = [
-  { src: logo35, name: "PNPM" },
-  { src: logo38, name: "shadcn/ui" },
+  //{ src: logo35, name: "PNPM" },
+  //{ src: logo38, name: "shadcn/ui" },
   { src: logo23, name: "Figma" },
   { src: logo36, name: "GSAP" },
   { src: logo19, name: "Git" },

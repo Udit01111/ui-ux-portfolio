@@ -27,7 +27,7 @@ export default function Me() {
               className="text-xl font-bold md:text-3xl lg:text-4xl text-white"
               whileHover={{ scale: 1.03 }}
             >
-              Shashwat Sharma
+              Udit.
             </motion.h1>
             <motion.h2
               className="text-sm font-normal md:text-base text-gray-400"
@@ -41,17 +41,20 @@ export default function Me() {
 
           <div className="text-white space-y-6 leading-relaxed">
             <p>
-              Hello! I'm <strong>Shashwat Sharma</strong>, a dedicated and results-driven Software Engineering student specializing in <strong>Cloud Computing</strong>. I'm currently pursuing my Bachelor's in Computer Science and Engineering at <strong>Dehradun Institute of Technology (DIT)</strong>, where I’ve built a strong academic foundation alongside practical experience in full stack development.
-            </p>
+  Hey, I'm <strong>Udit</strong> — a <strong>UI/UX Designer</strong> who turns ideas into digital experiences that feel effortless. 
+  With a blend of <strong>design creativity</strong> and <strong>engineering logic</strong>, I craft interfaces that don’t just look good, 
+  but work beautifully.
+</p>
+
 
             <p>
               I'm passionate about <strong>problem-solving</strong> and building impactful software. My core skills include:
             </p>
-
-            <ul className="list-disc pl-6">
-              <li>Developing scalable web applications using the <strong>MERN stack</strong></li>
-              <li>Implementing efficient algorithms and data structures in <strong>Python</strong></li>
-            </ul>
+<ul className="list-disc pl-6">
+  <li>Designing wireframes, prototypes, and responsive interfaces using <strong>Figma</strong> & <strong>Adobe XD</strong></li>
+  <li>Conducting <strong>user research</strong>, persona creation, and usability testing to inform design decisions</li>
+  <li>Collaborating with developers and leveraging my coding knowledge (<strong>HTML, CSS, JavaScript</strong>) to bridge design and implementation</li>
+</ul>
 
             <div>
               <p className="font-semibold text-2xl mb-3  ">Projects:</p>
@@ -90,7 +93,7 @@ export default function Me() {
             {/* Social Links */}
             <div className="flex items-center space-x-4 pt-2">
               <a
-                href="https://www.linkedin.com/in/shashwatsharma7/"
+                href="https://www.linkedin.com/in/udit011/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center text-blue-600 hover:text-blue-800 transition-all duration-200"
@@ -99,7 +102,7 @@ export default function Me() {
                 LinkedIn
               </a>
               <a
-                href="https://github.com/Shaxhwat7"
+                href="https://github.com/Udit01111"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center text-gray-300 hover:text-white transition-all duration-200"
@@ -108,7 +111,7 @@ export default function Me() {
                 GitHub
               </a>
               <a
-                href="https://leetcode.com/u/Shaxhwat/"
+                href="https://leetcode.com/u/Udit0001/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center text-green-500 hover:text-green-700 transition-all duration-200"

@@ -43,7 +43,7 @@ const Skills = () => {
           className={`flex space-x-4 px-6 md:space-x-6 md:px-8 animate-scroll-${direction}`}
           style={{
             width: "max-content",
-            animationDuration: "30s",
+            animationDuration: "15s",
             animationTimingFunction: "linear",
             animationIterationCount: "infinite",
           }}

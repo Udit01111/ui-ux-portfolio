@@ -3,6 +3,9 @@
 import React, { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import Navbar from "@/components/Navbar";
+import CountUp from "react-countup";
+import VisibilitySensor from "react-visibility-sensor";
+
 
 const Hero = () => {
   const canvasRef = useRef(null);
@@ -247,7 +250,7 @@ const Hero = () => {
               className="font-head break-words whitespace-nowrap overflow-hidden text-5xl font-extrabold leading-tight tracking-tight md:text-6xl lg:text-7xl xl:text-8xl 2xl:text-8xl"
               variants={letterContainer}
             >
-              {"Shashwat".split("").map((char, idx) => (
+              {"Udit.".split("").map((char, idx) => (
                 <motion.span
                   key={idx}
                   className="inline-block"
@@ -270,7 +273,7 @@ const Hero = () => {
                 },
               }}
             >
-              {"Fullstack Engineer Blending Performance, Usability, and System Design across the stack."
+              {"Crafting interfaces that don’t just look good — they work beautifully by blending design artistry with technical precision."
                 .split(" ")
                 .map((word, idx) => (
                   <motion.span
@@ -289,6 +292,42 @@ const Hero = () => {
                   </motion.span>
                 ))}
             </motion.p>
+          {/* 🔹 Animated Counters */}
+<div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12">
+  {[
+    { end: 3, label: "Years Learning" },
+    { end: 10, label: "Projects Built" },
+    { end: 15, label: "Technologies Used" },
+    { end: 999, label: "Cups of Coffee", isInfinity: true },
+  ].map((item, i) => (
+    <motion.div
+      key={i}
+      className="flex flex-col items-center"
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.3 }}
+      transition={{ duration: 0.6, delay: i * 0.2, ease: "easeOut" }}
+      whileHover={{ scale: 1.1 }}
+    >
+      <span className="text-4xl font-bold text-yellow-400">
+        {item.isInfinity ? (
+          "∞"
+        ) : (
+          <CountUp
+            end={item.end}
+            duration={2}
+            enableScrollSpy
+            scrollSpyOnce
+          >
+            {({ countUpRef }) => <span ref={countUpRef} />}
+          </CountUp>
+        )}
+        +
+      </span>
+      <p className="mt-2 text-gray-400">{item.label}</p>
+    </motion.div>
+  ))}
+</div>
           </motion.div>
         </div>
       </div>
